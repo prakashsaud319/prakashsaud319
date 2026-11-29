@@ -4,7 +4,7 @@ I'm exploring code through small, practical projects, with an interest in archit
 
 ## Projects
 
-**[Local Markdown Links](https://github.com/prakashsaud319/local-markdown-links)** — an offline Node.js tool for finding broken local links in Markdown. Includes automated tests, JSON output, and checks on Windows and Linux.
+**[Local Markdown Links](https://github.com/prakashsaud319/local-markdown-links)** — an offline Node.js tool for finding broken local links in Markdown. Includes automated tests, JSON output, and helpful error messages.
 
 ## What I'm practicing
 
