@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:6366f1,100:0f172a&height=220&section=header&text=Prakash%20Saud&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Architecture%20%7C%203D%20Visualization%20%7C%20Creative%20Technology&descAlignY=57&descSize=16&animation=fadeIn" width="100%" alt="Prakash Saud — Architecture, 3D Visualization and Creative Technology" />
+  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/header-flow.svg" width="100%" alt="Prakash Saud — Architecture, 3D Visualization and Creative Technology" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Prakash.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+digital+experiences.;Learning+to+code%2C+one+useful+project+at+a+time." alt="Animated introduction: exploring architecture, visualization and code" />
 
@@ -118,5 +118,5 @@ Interested in architecture, visualization, cultural heritage, or learning throug
 
 <div align="center">
   <p><em>Thoughtful spaces. Clear ideas. Constant learning.</em></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:6366f1,100:0f172a&height=110&section=footer" width="100%" alt="Teal and indigo wave footer" />
+  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/footer-flow.svg" width="100%" alt="Smooth spectrum color-changing wave footer" />
 </div>
