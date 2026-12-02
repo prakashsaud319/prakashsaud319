@@ -32,7 +32,7 @@ const prakash = {
   design: ["Architectural drawing", "3D visualization", "Physical models"],
   toolkit: ["AutoCAD", "SketchUp", "D5 Render"],
   learning: ["JavaScript", "Node.js"],
-  interests: ["Sustainable design", "Cultural heritage", "Creative technology"]
+  interests: ["Sustainable design", "Cultural heritage", "Creative technology", "GIS & OpenStreetMap mapping"]
 };
 ```
 
@@ -68,6 +68,25 @@ My workflow moves between drawings, digital models, realistic visualization, and
 </details>
 
 ---
+
+## Experience
+
+
+- **On-the-Job Training Trainee — Mahakali Irrigation Project Stage-III**, Mahendranagar (Jun–Sep 2025) — Canal surveying, site supervision, and estimation & BOQ preparation on a large-scale irrigation project; worked with irrigation structures, RCC & reinforcement, AutoCAD, Excel, and Google Sheets.
+- **On-the-Job Training Trainee — Mahakali River Training Project**, Khalanga, Darchula (Apr–Jul 2023) — Site supervision, quantity measurement, estimation, and drawing & surveying for river protection works including gabion, breast, and retaining walls.
+- **Physics & Mathematics Tutor — The Achievers Institute of Learning**, Mahendranagar (2025–Present) — Teaching Classes 11–12 and entrance-preparation students.
+
+
+## Leadership & Community
+
+
+- **Joint Secretary** — Far Western University YouthMappers (GIS / OpenStreetMap mapping)
+- **Tail Twister** — Leo Club, Far Western University
+- **President** — Children's Club, Malikarjun Model Secondary School (2023–2024)
+
+
+---
+
 
 ## Learning in Public
 
@@ -110,6 +129,9 @@ Some projects use AI assistance. I aim to document what each project does, how t
 ## Let's Connect
 
 Interested in architecture, visualization, cultural heritage, or learning through practical projects? I'd enjoy exchanging ideas.
+
+
+- Portfolio: https://prakash-saud-portfolio.vercel.app/
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prakash-saud-93a282420/"><img src="https://img.shields.io/badge/LinkedIn-Prakash_Saud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Prakash Saud on LinkedIn" /></a>
