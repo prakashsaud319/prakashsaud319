@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Prakash Saud</title>
+<desc id="desc">Smooth looping spectrum gradient with gently floating waves.</desc>
+<defs><linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="30%"><stop offset="0%" stop-color="#b83250"><animate attributeName="stop-color" values="#b83250;#a65316;#657b18;#15805a;#087f9c;#365bc5;#7440bd;#ad358d;#b83250" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop><stop offset="50%" stop-color="#657b18"><animate attributeName="stop-color" values="#657b18;#15805a;#087f9c;#365bc5;#7440bd;#ad358d;#b83250;#a65316;#657b18" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop><stop offset="100%" stop-color="#087f9c"><animate attributeName="stop-color" values="#087f9c;#365bc5;#7440bd;#ad358d;#b83250;#a65316;#657b18;#15805a;#087f9c" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop><animateTransform attributeName="gradientTransform" type="translate" values="0 0;0.08 0;0 0" dur="16s" repeatCount="indefinite"/></linearGradient></defs>
+<path fill="url(#flow)" d="M0 0H1200V225 Q900 275 600 225 T0 225Z"><animate attributeName="d" values="M0 0H1200V225 Q900 275 600 225 T0 225Z;M0 0H1200V225 Q900 175 600 225 T0 225Z;M0 0H1200V225 Q900 275 600 225 T0 225Z" dur="10s" repeatCount="indefinite"/></path>
+<path fill="url(#flow)" opacity=".22" d="M0 210 Q300 270 600 225 T1200 225 V240 Q900 290 600 240 T0 240Z"/>
+<g fill="#fff" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+<text x="600" y="110" font-size="60" font-weight="700">Prakash Saud</text>
+<text x="600" y="156" font-size="22">Architecture | 3D Visualization | Creative Technology</text>
+</g>
+</svg>
