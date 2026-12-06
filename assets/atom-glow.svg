@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="190" viewBox="0 0 220 190" role="img" aria-labelledby="title desc">
+  <title id="title">Glowing atom in motion</title>
+  <desc id="desc">A luminous nucleus and three continuously orbiting electrons. The background is fully transparent.</desc>
+  <defs>
+    <filter id="orbitGlow" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.5"/><feComposite in="SourceGraphic" operator="over"/></filter>
+    <filter id="electronGlow" x="-200%" y="-200%" width="500%" height="500%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3"/><feComposite in="SourceGraphic" operator="over"/></filter>
+    <radialGradient id="core"><stop stop-color="#fff"/><stop offset=".35" stop-color="#a5f3fc"/><stop offset="1" stop-color="#22d3ee"/></radialGradient>
+  </defs>
+  <g transform="translate(110 95)">
+    <g transform="rotate(-30)">
+      <ellipse rx="74" ry="28" fill="none" stroke="#38bdf8" stroke-width="1.7" opacity=".9" filter="url(#orbitGlow)"/>
+      <circle r="4.7" fill="#bae6fd" filter="url(#electronGlow)"><animateMotion dur="4s" repeatCount="indefinite" path="M74 0 A74 28 0 1 1 -74 0 A74 28 0 1 1 74 0"/></circle>
+    </g>
+    <g transform="rotate(30)">
+      <ellipse rx="74" ry="28" fill="none" stroke="#2dd4bf" stroke-width="1.7" opacity=".9" filter="url(#orbitGlow)"/>
+      <circle r="4.7" fill="#99f6e4" filter="url(#electronGlow)"><animateMotion dur="4.8s" begin="-1.6s" repeatCount="indefinite" path="M74 0 A74 28 0 1 1 -74 0 A74 28 0 1 1 74 0"/></circle>
+    </g>
+    <g transform="rotate(90)">
+      <ellipse rx="74" ry="28" fill="none" stroke="#a78bfa" stroke-width="1.7" opacity=".9" filter="url(#orbitGlow)"/>
+      <circle r="4.7" fill="#ddd6fe" filter="url(#electronGlow)"><animateMotion dur="5.6s" begin="-3.2s" repeatCount="indefinite" path="M74 0 A74 28 0 1 1 -74 0 A74 28 0 1 1 74 0"/></circle>
+    </g>
+    <circle r="10" fill="#22d3ee" opacity=".35" filter="url(#electronGlow)"><animate attributeName="opacity" values=".25;.6;.25" dur="4s" repeatCount="indefinite"/></circle>
+    <circle r="9" fill="url(#core)" filter="url(#electronGlow)"/>
+  </g>
+</svg>
