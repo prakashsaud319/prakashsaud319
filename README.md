@@ -3,7 +3,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Prakash.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+digital+experiences.;Learning+to+code%2C+one+useful+project+at+a+time." alt="Animated introduction: exploring architecture, visualization and code" />
 
-  <p><img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/atom-flow.svg" width="280" height="150" alt="Animated atom with flowing blue, teal and violet electron orbits" /></p>
+  <p><img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/atom-glow.svg" width="220" height="190" alt="Glowing animated atom with a transparent background" /></p>
 
   <p><strong>B.Arch student · Designer in progress · Curious about code</strong></p>
   <p>Exploring the connections between thoughtful spaces, cultural heritage, and practical digital tools.</p>
