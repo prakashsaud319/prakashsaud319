@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/header-flow.svg" width="100%" alt="Prakash Saud — Architecture, 3D Visualization and Creative Technology" />
+  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/header-stars.svg" width="100%" alt="Prakash Saud — Architecture, 3D Visualization and Creative Technology" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Prakash.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+digital+experiences.;Learning+to+code%2C+one+useful+project+at+a+time." alt="Animated introduction: exploring architecture, visualization and code" />
 
-  <p><img src="assets/atom-orbits.svg" width="120" alt="Small glowing atom with continuously flowing electrons and rotating orbits" /></p>
+  <p><img src="assets/atom-stable.svg" width="120" alt="Small glowing atom with fixed orbits and moving electrons" /></p>
 
   <p><strong>B.Arch student · Designer in progress · Curious about code</strong></p>
   <p>Exploring the connections between thoughtful spaces, cultural heritage, and practical digital tools.</p>
@@ -142,5 +142,5 @@ Interested in architecture, visualization, cultural heritage, or learning throug
 
 <div align="center">
   <p><em>Thoughtful spaces. Clear ideas. Constant learning.</em></p>
-  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/footer-flow.svg" width="100%" alt="Smooth spectrum color-changing wave footer" />
+  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/footer-stars.svg" width="100%" alt="Dark glowing-star footer" />
 </div>
