@@ -51,22 +51,11 @@ const prakash = {
 
 My workflow moves between drawings, digital models, realistic visualization, and physical studies to explore how an idea becomes a space.
 
-## Featured Project
-
-### [Personal Architecture Portfolio](https://prakash-saud-portfolio.vercel.app/)
-
-My portfolio brings together architectural studio projects, physical models, paintings, drafting studies, mapping, and practical experience. Project case studies share the ideas, process, and reflections behind the work.
-
-**Built with:** HTML, CSS, and JavaScript · Pages CMS for content editing · GitHub and Vercel for publishing.
-
-[**Explore the live portfolio →**](https://prakash-saud-portfolio.vercel.app/)
-
----
-
 ## Selected Academic Work
 
 | Project | Exploration | Format |
 | :--- | :--- | :--- |
+| [**Personal Architecture Portfolio**](https://prakash-saud-portfolio.vercel.app/) | Bringing together studio projects, models, art, drafting, and practical experience | CMS-managed portfolio website |
 | **Harmony Park** · 2025 | Circulation, proportion, and the experience of public space | Landscape model |
 | **Fallingwater Study Model** · 2025 | Frank Lloyd Wright's approach to architecture, nature, and structure | Physical study model |
 | **Marina Bay Sands Study Model** | Architectural form and model making | Architectural study model |
