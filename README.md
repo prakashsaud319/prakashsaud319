@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/name-reference-dots.svg" width="100%" alt="Prakash Saud animated green dot-matrix name" />
+  <img src="assets/name-rgb-dots.svg" width="100%" alt="Prakash Saud animated green dot-matrix name" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Prakash.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+digital+experiences.;Learning+to+code%2C+one+useful+project+at+a+time." alt="Animated introduction: exploring architecture, visualization and code" />
 
@@ -12,14 +12,22 @@
   <a href="https://github.com/prakashsaud319?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
 
   <br /><br />
-  <a href="#about-me">About</a> &nbsp; · &nbsp;
   <a href="#design-toolkit">Toolkit</a> &nbsp; · &nbsp;
+  <a href="#about-me">About</a> &nbsp; · &nbsp;
   <a href="#selected-academic-work">Academic Work</a> &nbsp; · &nbsp;
   <a href="#learning-in-public">Learning</a> &nbsp; · &nbsp;
   <a href="#github-activity">Activity</a>
 </div>
 
 ---
+
+## Design Toolkit
+
+<p align="center"><img src="assets/virus-toolkit.svg" width="100%" alt="VIRUS toolkit — architecture, design, mapping and coding icons flowing around a glowing infinity loop" /></p>
+
+<p align="center"><strong>Observe → Sketch → Draft → Model → Visualize → Refine</strong></p>
+
+My workflow moves between drawings, digital models, realistic visualization, and physical studies to explore how an idea becomes a space.
 
 ## About Me
 
@@ -37,14 +45,6 @@ const prakash = {
   interests: ["Sustainable design", "Cultural heritage", "Creative technology", "GIS & OpenStreetMap mapping"]
 };
 ```
-
-## Design Toolkit
-
-<p align="center"><img src="assets/virus-toolkit.svg" width="100%" alt="VIRUS toolkit — architecture, design, mapping and coding icons flowing around a glowing infinity loop" /></p>
-
-<p align="center"><strong>Observe → Sketch → Draft → Model → Visualize → Refine</strong></p>
-
-My workflow moves between drawings, digital models, realistic visualization, and physical studies to explore how an idea becomes a space.
 
 ## Selected Academic Work
 
