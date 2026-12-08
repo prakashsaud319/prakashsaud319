@@ -40,12 +40,7 @@ const prakash = {
 
 ## Design Toolkit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AutoCAD-Drafting-E51050?style=for-the-badge" alt="AutoCAD for drafting" />
-  <img src="https://img.shields.io/badge/SketchUp-3D_Modeling-005F9E?style=for-the-badge" alt="SketchUp for 3D modeling" />
-  <img src="https://img.shields.io/badge/D5_Render-Visualization-14B8A6?style=for-the-badge" alt="D5 Render for visualization" />
-  <img src="https://img.shields.io/badge/Physical_Models-Making-6366F1?style=for-the-badge" alt="Physical model making" />
-</p>
+<p align="center"><img src="assets/virus-toolkit.svg" width="100%" alt="VIRUS toolkit — architecture, design, mapping and coding icons flowing around a glowing infinity loop" /></p>
 
 <p align="center"><strong>Observe → Sketch → Draft → Model → Visualize → Refine</strong></p>
 
