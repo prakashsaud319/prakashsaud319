@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/prakashsaud319/prakashsaud319/main/assets/header-blue-stars.svg" width="100%" alt="Prakash Saud — Architecture, 3D Visualization and Creative Technology" />
+  <img src="assets/name-contribution-grid.svg" width="100%" alt="Prakash Saud in an animated contribution-style grid" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Prakash.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+digital+experiences.;Learning+to+code%2C+one+useful+project+at+a+time." alt="Animated introduction: exploring architecture, visualization and code" />
 
