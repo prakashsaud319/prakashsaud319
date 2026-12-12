@@ -129,7 +129,7 @@ Some projects use AI assistance. I aim to document what each project does, how t
 Interested in architecture, visualization, cultural heritage, or learning through practical projects? I'd enjoy exchanging ideas.
 
 
-- Portfolio: https://prakash-saud-portfolio.vercel.app/
+- Portfolio: https:(https://www.saudprakash.com.np/)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prakash-saud-93a282420/"><img src="https://img.shields.io/badge/LinkedIn-Prakash_Saud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Prakash Saud on LinkedIn" /></a>
