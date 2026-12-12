@@ -8,7 +8,7 @@
   <p><strong>B.Arch student · Designer in progress · Curious about code</strong></p>
   <p>Exploring the connections between thoughtful spaces, cultural heritage, and practical digital tools.</p>
 
-  <a href="https://www.linkedin.com/in/prakash-saud-93a282420/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/prakashsaud/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/prakashsaud319?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub repositories" /></a>
 
   <br /><br />
@@ -50,7 +50,7 @@ const prakash = {
 
 | Project | Exploration | Format |
 | :--- | :--- | :--- |
-| [**Personal Architecture Portfolio**](https://prakash-saud-portfolio.vercel.app/) | Bringing together studio projects, models, art, drafting, and practical experience | CMS-managed portfolio website |
+| [**Personal Architecture Portfolio**](https://www.saudprakash.com.np/) | Bringing together studio projects, models, art, drafting, and practical experience | CMS-managed portfolio website |
 | **Harmony Park** · 2025 | Circulation, proportion, and the experience of public space | Landscape model |
 | **Fallingwater Study Model** · 2025 | Frank Lloyd Wright's approach to architecture, nature, and structure | Physical study model |
 | **Marina Bay Sands Study Model** | Architectural form and model making | Architectural study model |
@@ -132,7 +132,7 @@ Interested in architecture, visualization, cultural heritage, or learning throug
 - Portfolio: https:(https://www.saudprakash.com.np/)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prakash-saud-93a282420/"><img src="https://img.shields.io/badge/LinkedIn-Prakash_Saud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Prakash Saud on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/prakashsaud/"><img src="https://img.shields.io/badge/LinkedIn-Prakash_Saud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Prakash Saud on LinkedIn" /></a>
   <a href="https://github.com/prakashsaud319"><img src="https://img.shields.io/badge/GitHub-prakashsaud319-181717?style=for-the-badge&logo=github&logoColor=white" alt="Prakash Saud on GitHub" /></a>
 </p>
 
